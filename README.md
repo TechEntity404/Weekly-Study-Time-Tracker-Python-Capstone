@@ -236,6 +236,9 @@ The project provides a practical understanding of how study records can be store
 ---
 
 **Project:** Weekly Study Time Tracker  
+**Name:** Anshul Jain  
+**Roll No.:** 2601410019 
+**Program:** Btech Cse CyberSecurity 
 **Course:** CSE101 – Programming for Problem Solving Using Python  
 **Language:** Python 3  
 **Storage:** CSV File
